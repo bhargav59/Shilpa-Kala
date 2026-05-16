@@ -1,5 +1,6 @@
 package com.shilpakala.showcase.ui.components
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -22,10 +23,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
-import com.bumptech.glide.integration.compose.ExperimentalGlideComposeApi
-import com.bumptech.glide.integration.compose.GlideImage
+import com.shilpakala.showcase.R
 import com.shilpakala.showcase.data.model.TimelineStep
 import com.shilpakala.showcase.ui.theme.Gold60
 import com.shilpakala.showcase.ui.theme.GalleryMediumGray
@@ -33,25 +34,25 @@ import com.shilpakala.showcase.ui.theme.IvoryDim
 
 /**
  * A single step in the vertical creation timeline.
- *
- * Visual structure:
- * ┌─────┬────────────────────────────────────┐
- * │  ●  │  Step Title                         │
- * │  │  │  Description text...                │
- * │  │  │  [Image]                            │
- * │  │  │  Day X                              │
- * │  │  │                                     │
- * └─────┴────────────────────────────────────┘
- *
- * The left side has a connected vertical line with a numbered circle.
+ * Uses locally bundled images — no internet needed.
  */
-@OptIn(ExperimentalGlideComposeApi::class)
 @Composable
 fun TimelineItem(
     step: TimelineStep,
     isLast: Boolean,
     modifier: Modifier = Modifier
 ) {
+    // Cycle through available local art images for timeline steps
+    val stepImages = listOf(
+        R.drawable.sks_hoysala_panel,
+        R.drawable.sks_nataraja,
+        R.drawable.sks_ganesha,
+        R.drawable.sks_durga,
+        R.drawable.sks_krishna,
+        R.drawable.sks_vishnu
+    )
+    val stepImageRes = stepImages[(step.stepNumber - 1) % stepImages.size]
+
     Row(
         modifier = modifier
             .fillMaxWidth()
@@ -113,19 +114,9 @@ fun TimelineItem(
 
             Spacer(modifier = Modifier.height(12.dp))
 
-            // Fix for Wikimedia image loading
-            val glideUrl = androidx.compose.runtime.remember(step.imageUrl) {
-                com.bumptech.glide.load.model.GlideUrl(
-                    step.imageUrl,
-                    com.bumptech.glide.load.model.LazyHeaders.Builder()
-                        .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
-                        .build()
-                )
-            }
-
-            // Step image
-            GlideImage(
-                model = glideUrl,
+            // Step image — local resource
+            Image(
+                painter = painterResource(id = stepImageRes),
                 contentDescription = step.title,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier

@@ -1,0 +1,4 @@
+com.shilpakala.showcase.test.app-androidTest-0 /Users/bhaskar/Downloads/99/app/build/generated/res/resValues/androidTest/debug
+com.shilpakala.showcase.test.app-mergeDebugAndroidTestResources-1 /Users/bhaskar/Downloads/99/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.shilpakala.showcase.test.app-mergeDebugAndroidTestResources-2 /Users/bhaskar/Downloads/99/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.shilpakala.showcase.test.app-debugAndroidTest-3 /Users/bhaskar/Downloads/99/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

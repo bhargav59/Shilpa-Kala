@@ -30,5 +30,7 @@ data class Sculpture(
     val style: String,
     val isAvailable: Boolean = true,
     val timelineSteps: List<TimelineStep> = emptyList(),
-    val aspectRatio: Float = 0.75f
+    val aspectRatio: Float = 0.75f,
+    /** Local drawable resource ID. If non-zero, always used instead of imageUrl. */
+    val drawableRes: Int = 0
 )

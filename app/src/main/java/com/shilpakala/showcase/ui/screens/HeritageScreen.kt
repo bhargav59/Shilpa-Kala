@@ -39,8 +39,9 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.bumptech.glide.integration.compose.ExperimentalGlideComposeApi
-import com.bumptech.glide.integration.compose.GlideImage
+import androidx.compose.foundation.Image
+import com.shilpakala.showcase.R
+import androidx.compose.ui.res.painterResource
 import com.shilpakala.showcase.data.model.HeritageStyle
 import com.shilpakala.showcase.data.repository.SculptureRepository
 import com.shilpakala.showcase.ui.theme.Gold60
@@ -103,7 +104,7 @@ fun HeritageScreen(
     }
 }
 
-@OptIn(ExperimentalGlideComposeApi::class, ExperimentalLayoutApi::class)
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun HeritageStyleCard(style: HeritageStyle) {
     Card(
@@ -114,17 +115,14 @@ private fun HeritageStyleCard(style: HeritageStyle) {
         Column {
             // Hero image with overlay
             Box {
-                // Fix for Wikimedia image loading
-                val glideUrl = androidx.compose.runtime.remember(style.imageUrl) {
-                    com.bumptech.glide.load.model.GlideUrl(
-                        style.imageUrl,
-                        com.bumptech.glide.load.model.LazyHeaders.Builder()
-                            .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
-                            .build()
-                    )
+                // Use local Hoysala panel image for all heritage styles
+                val imgRes = when (style.name) {
+                    "Hoysala" -> R.drawable.sks_hoysala_panel
+                    "Dravidian" -> R.drawable.sks_nandi
+                    else -> R.drawable.sks_lakshmi
                 }
-                GlideImage(
-                    model = glideUrl,
+                Image(
+                    painter = painterResource(id = imgRes),
                     contentDescription = style.name,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))

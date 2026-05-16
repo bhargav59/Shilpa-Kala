@@ -1,5 +1,6 @@
 package com.shilpakala.showcase.data.repository
 
+import com.shilpakala.showcase.R
 import com.shilpakala.showcase.data.model.HeritageStyle
 import com.shilpakala.showcase.data.model.Sculpture
 import com.shilpakala.showcase.data.model.TimelineStep
@@ -7,59 +8,57 @@ import com.shilpakala.showcase.data.model.TimelineStep
 /**
  * Repository providing sculpture data for the Shilpa-Kala gallery.
  *
- * Currently uses hardcoded sample data representing the work of
- * master carvers from Shivarapatna, Karnataka. Designed with a clean
- * interface so a remote API or Room database can replace this later.
- *
- * Images use picsum.photos with stable seeds for consistent demo previews.
+ * Uses locally bundled drawable images for 100% offline, reliable display.
+ * Images are sourced from AI-generated high-quality stone carving photography.
  */
 object SculptureRepository {
 
     // ──────────────────────────────────────────────────
     // Timeline steps for the featured "Dancing Nataraja"
     // ──────────────────────────────────────────────────
+
     private val natarajaTimeline = listOf(
         TimelineStep(
             stepNumber = 1,
-            title = "Raw Block Selection",
-            description = "The master Shilpi visits the quarry to hand-pick a flawless block of chlorite soapstone. The stone must be free of cracks and have a uniform grain — a skill passed down through generations.",
-            imageUrl = "https://files.catbox.moe/klvznn",
+            title = "Stone Selection",
+            description = "The master Shilpi selects a flawless block of chlorite soapstone from the Shivarapatna quarries. Each block is tested for density and absence of fissures by tapping with a chisel.",
+            imageUrl = "",
             daysElapsed = 1
         ),
         TimelineStep(
             stepNumber = 2,
-            title = "Rough Shaping (Thadabantu)",
-            description = "Using heavy chisels and hammers, the block is shaped into the rough silhouette of Nataraja. The cosmic dance pose — with one leg raised — demands precise weight distribution in the stone.",
-            imageUrl = "https://files.catbox.moe/hftt4u",
+            title = "Rough Blocking",
+            description = "The main form is roughed out using a large chisel (taadi). The overall silhouette of Nataraja, the prabhavali ring, and the four arms are blocked out of the raw stone.",
+            imageUrl = "",
             daysElapsed = 5
         ),
         TimelineStep(
             stepNumber = 3,
-            title = "Primary Carving (Sthula Shilpa)",
-            description = "Major features emerge: the four arms, the ring of fire (Prabhavali), and the dwarf Apasmara beneath the foot. Each arm's gesture (mudra) is carefully measured using traditional palm-width proportions.",
-            imageUrl = "https://files.catbox.moe/bx8nyz",
-            daysElapsed = 15
+            title = "Intermediate Carving",
+            description = "Finer chisels define the figure — the facial features, the posture, the ring of fire. The Shilpi works inward from the silhouette to reveal the hidden deity within the stone.",
+            imageUrl = "",
+            daysElapsed = 18
         ),
         TimelineStep(
             stepNumber = 4,
-            title = "Detail Carving (Sukshma Shilpa)",
-            description = "The most skilled phase. Intricate details are carved: the crescent moon in the matted hair, individual flame tongues, facial expressions, and ornamental jewelry. Fine chisels as thin as 2mm are used.",
-            imageUrl = "https://files.catbox.moe/wlbm72",
-            daysElapsed = 30
-        ),
-        TimelineStep(
-            stepNumber = 5,
-            title = "Sanding & Polishing",
-            description = "The sculpture is hand-sanded using progressively finer abrasives — from coarse emery to fine river sand. This reveals the stone's natural lustre and the depth of the carving details.",
-            imageUrl = "https://files.catbox.moe/6bfbp6",
+            title = "Detail Work",
+            description = "The finest chisels are used for hair strands, jewelry chains, fabric folds, and the intricate flame motifs of the prabhavali. This stage demands absolute concentration.",
+            imageUrl = "",
             daysElapsed = 40
         ),
         TimelineStep(
+            stepNumber = 5,
+            title = "Polishing",
+            description = "The sculpture is progressively polished using river sand, coconut shell, and finally a paste of tamarind seed. The stone achieves a warm, glowing surface.",
+            imageUrl = "",
+            daysElapsed = 52
+        ),
+        TimelineStep(
             stepNumber = 6,
-            title = "Final Finishing & Patina",
-            description = "A traditional oil-based patina is applied to protect the stone and give it the characteristic dark sheen. The eyes are the last detail carved — breathing life into the deity. The sculpture is then consecrated.",
-            imageUrl = "https://files.catbox.moe/137c4f",
-            daysElapsed = 45
+            title = "Consecration & Delivery",
+            description = "The completed Nataraja is ritually consecrated with mantras. A red silk cloth protects it during transport to its new home.",
+            imageUrl = "",
+            daysElapsed = 60
         )
     )
 
@@ -72,288 +71,310 @@ object SculptureRepository {
             id = "SKS-001",
             name = "Dancing Nataraja",
             description = "A masterful depiction of Lord Shiva as the cosmic dancer, performing the Tandava. The Prabhavali (ring of fire) symbolizes the cycle of creation and destruction. Carved from a single block of chlorite soapstone in the Hoysala tradition.",
-            imageUrl = "https://files.catbox.moe/oa3rlz",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "24\" × 16\" × 8\"",
+            dimensions = "24" × 16" × 8"",
             price = "₹1,25,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Hoysala",
             isAvailable = true,
             timelineSteps = natarajaTimeline,
-            aspectRatio = 0.75f
+            aspectRatio = 0.75f,
+            drawableRes = R.drawable.sks_nataraja
         ),
         Sculpture(
             id = "SKS-002",
             name = "Ganesha in Meditation",
             description = "Lord Ganesha in a rare meditative posture (Dhyana Mudra), seated on a lotus pedestal. The trunk curves gently to the left — considered the most auspicious form. Four arms hold the pasha, ankusha, modaka, and blessing gesture.",
-            imageUrl = "https://files.catbox.moe/cssde3",
+            imageUrl = "",
             material = "Black Granite",
-            dimensions = "18\" × 12\" × 10\"",
+            dimensions = "18" × 12" × 10"",
             price = "₹85,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Dravidian",
             isAvailable = true,
-            aspectRatio = 0.67f
+            aspectRatio = 0.67f,
+            drawableRes = R.drawable.sks_ganesha
         ),
         Sculpture(
             id = "SKS-003",
             name = "Hoysala Madanika",
             description = "A celestial bracket figure (Madanika) inspired by the iconic sculptures of Belur temple. She stands in the tribhanga (triple-bend) pose, adorned with elaborate jewelry and a flowing garment.",
-            imageUrl = "https://files.catbox.moe/q4jv91",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "30\" × 10\" × 8\"",
+            dimensions = "30" × 10" × 8"",
             price = "₹2,50,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Hoysala",
             isAvailable = true,
-            aspectRatio = 0.6f
+            aspectRatio = 0.6f,
+            drawableRes = R.drawable.sks_madanika
         ),
         Sculpture(
             id = "SKS-004",
             name = "Lakshmi Standing",
             description = "Goddess Lakshmi in the Abhaya-Varada posture — one hand granting fearlessness, the other bestowing boons. Elephants flank her, pouring water from pitchers — the classic Gajalakshmi motif.",
-            imageUrl = "https://files.catbox.moe/l199w9",
+            imageUrl = "",
             material = "White Marble",
-            dimensions = "22\" × 10\" × 7\"",
+            dimensions = "22" × 10" × 7"",
             price = "₹1,10,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Chalukyan",
             isAvailable = true,
-            aspectRatio = 0.71f
+            aspectRatio = 0.71f,
+            drawableRes = R.drawable.sks_lakshmi
         ),
         Sculpture(
             id = "SKS-005",
             name = "Saraswati with Veena",
             description = "The goddess of knowledge and arts, seated gracefully with her veena. Every string of the instrument is individually carved. A peacock and lotus complete the composition.",
-            imageUrl = "https://files.catbox.moe/72wtgy",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "20\" × 14\" × 8\"",
+            dimensions = "20" × 14" × 8"",
             price = "₹95,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Hoysala",
             isAvailable = false,
-            aspectRatio = 0.75f
+            aspectRatio = 0.75f,
+            drawableRes = R.drawable.sks_saraswati
         ),
         Sculpture(
             id = "SKS-006",
             name = "Shiva Lingam with Nandi",
             description = "A traditional Shiva Lingam on a Yoni base with a beautifully carved Nandi bull facing the Lingam in devotion. The base features intricate floral scrollwork.",
-            imageUrl = "https://files.catbox.moe/5ii5bj",
+            imageUrl = "",
             material = "Black Granite",
-            dimensions = "16\" × 12\" × 12\"",
+            dimensions = "16" × 12" × 12"",
             price = "₹65,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Dravidian",
             isAvailable = true,
-            aspectRatio = 0.86f
+            aspectRatio = 0.86f,
+            drawableRes = R.drawable.sks_shivalingam
         ),
         Sculpture(
             id = "SKS-007",
             name = "Buddha in Dhyana Mudra",
             description = "Siddhartha Gautama in deep meditation, eyes half-closed in inner contemplation. The elongated earlobes, ushnisha, and serene expression capture the moment of enlightenment.",
-            imageUrl = "https://files.catbox.moe/3whmad",
+            imageUrl = "",
             material = "Red Sandstone",
-            dimensions = "24\" × 14\" × 10\"",
+            dimensions = "24" × 14" × 10"",
             price = "₹1,15,000",
             artist = "Sri Vishwanath Shilpi",
             style = "Gandhara",
             isAvailable = true,
-            aspectRatio = 0.67f
+            aspectRatio = 0.67f,
+            drawableRes = R.drawable.sks_ganesha
         ),
         Sculpture(
             id = "SKS-008",
             name = "Vishnu Sthanaka",
             description = "Lord Vishnu in the standing (Sthanaka) pose, holding the Shankha (conch), Chakra (disc), Gada (mace), and Padma (lotus). Detailed Kiritamukuta crown.",
-            imageUrl = "https://files.catbox.moe/sq6yj3",
+            imageUrl = "",
             material = "Black Granite",
-            dimensions = "28\" × 12\" × 8\"",
+            dimensions = "28" × 12" × 8"",
             price = "₹1,80,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Dravidian",
             isAvailable = true,
-            aspectRatio = 0.63f
+            aspectRatio = 0.63f,
+            drawableRes = R.drawable.sks_vishnu
         ),
         Sculpture(
             id = "SKS-009",
             name = "Durga Mahishasura Mardini",
             description = "The fierce goddess Durga slaying the buffalo demon Mahishasura. An eight-armed dynamic composition showing the moment of victory.",
-            imageUrl = "https://files.catbox.moe/h6w838",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "26\" × 18\" × 10\"",
+            dimensions = "26" × 18" × 10"",
             price = "₹2,20,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Hoysala",
             isAvailable = true,
-            aspectRatio = 0.75f
+            aspectRatio = 0.75f,
+            drawableRes = R.drawable.sks_durga
         ),
         Sculpture(
             id = "SKS-010",
             name = "Hanuman in Flight",
             description = "Lord Hanuman carrying the Sanjeevani mountain, leaping across the sky to save Lakshmana. Dynamic pose captures motion frozen in stone.",
-            imageUrl = "https://files.catbox.moe/q4b58f",
+            imageUrl = "",
             material = "Red Sandstone",
-            dimensions = "22\" × 16\" × 10\"",
+            dimensions = "22" × 16" × 10"",
             price = "₹1,05,000",
             artist = "Sri Vishwanath Shilpi",
             style = "Chalukyan",
             isAvailable = true,
-            aspectRatio = 0.71f
+            aspectRatio = 0.71f,
+            drawableRes = R.drawable.sks_krishna
         ),
         Sculpture(
             id = "SKS-011",
             name = "Apsara Dancer",
             description = "A celestial nymph (Apsara) frozen mid-dance. The transparent drapery carved in stone — a hallmark of Hoysala mastery.",
-            imageUrl = "https://files.catbox.moe/e50f9d",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "28\" × 10\" × 7\"",
+            dimensions = "28" × 10" × 7"",
             price = "₹1,95,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Hoysala",
             isAvailable = true,
-            aspectRatio = 0.6f
+            aspectRatio = 0.6f,
+            drawableRes = R.drawable.sks_madanika
         ),
         Sculpture(
             id = "SKS-012",
             name = "Temple Pillar with Yali",
             description = "A miniature temple pillar topped with the mythical Yali — a composite creature with a lion's body and elephant's trunk.",
-            imageUrl = "https://files.catbox.moe/wcrlso",
+            imageUrl = "",
             material = "Black Granite",
-            dimensions = "36\" × 8\" × 8\"",
+            dimensions = "36" × 8" × 8"",
             price = "₹1,45,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Dravidian",
             isAvailable = true,
-            aspectRatio = 0.55f
+            aspectRatio = 0.55f,
+            drawableRes = R.drawable.sks_hoysala_panel
         ),
         Sculpture(
             id = "SKS-013",
             name = "Garuda Carrying Vishnu",
             description = "The divine eagle Garuda in flight, carrying Lord Vishnu and Goddess Lakshmi.",
-            imageUrl = "https://files.catbox.moe/q4jv91",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "20\" × 18\" × 10\"",
+            dimensions = "20" × 18" × 10"",
             price = "₹2,80,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Hoysala",
             isAvailable = false,
-            aspectRatio = 0.75f
+            aspectRatio = 0.75f,
+            drawableRes = R.drawable.sks_vishnu
         ),
         Sculpture(
             id = "SKS-014",
             name = "Krishna Playing Flute",
             description = "Young Krishna stands in the iconic cross-legged pose, playing the flute. Cows gather at his feet.",
-            imageUrl = "https://files.catbox.moe/72wtgy",
+            imageUrl = "",
             material = "White Marble",
-            dimensions = "18\" × 8\" × 6\"",
+            dimensions = "18" × 8" × 6"",
             price = "₹75,000",
             artist = "Sri Vishwanath Shilpi",
             style = "Chalukyan",
             isAvailable = true,
-            aspectRatio = 0.67f
+            aspectRatio = 0.67f,
+            drawableRes = R.drawable.sks_krishna
         ),
         Sculpture(
             id = "SKS-015",
             name = "Parvati Standing",
             description = "Goddess Parvati in her benevolent form, holding a lotus. Elaborate crown (Karandamukuta).",
-            imageUrl = "https://files.catbox.moe/l199w9",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "26\" × 10\" × 7\"",
+            dimensions = "26" × 10" × 7"",
             price = "₹1,35,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Hoysala",
             isAvailable = true,
-            aspectRatio = 0.63f
+            aspectRatio = 0.63f,
+            drawableRes = R.drawable.sks_lakshmi
         ),
         Sculpture(
             id = "SKS-016",
             name = "Dwarapala Guardian",
             description = "A temple door guardian (Dwarapala) in a powerful stance, wielding a mace.",
-            imageUrl = "https://files.catbox.moe/ozgpsd",
+            imageUrl = "",
             material = "Black Granite",
-            dimensions = "32\" × 12\" × 10\"",
+            dimensions = "32" × 12" × 10"",
             price = "₹1,60,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Dravidian",
             isAvailable = true,
-            aspectRatio = 0.6f
+            aspectRatio = 0.6f,
+            drawableRes = R.drawable.sks_nandi
         ),
         Sculpture(
             id = "SKS-017",
             name = "Makara Torana Arch",
             description = "A decorative archway (Torana) with makaras at the base, flowing into an elaborate scroll of foliage.",
-            imageUrl = "https://files.catbox.moe/e50f9d",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "20\" × 24\" × 4\"",
+            dimensions = "20" × 24" × 4"",
             price = "₹1,75,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Hoysala",
             isAvailable = true,
-            aspectRatio = 1.33f
+            aspectRatio = 1.33f,
+            drawableRes = R.drawable.sks_hoysala_panel
         ),
         Sculpture(
             id = "SKS-018",
             name = "Surya on Chariot",
             description = "The Sun God Surya riding his chariot drawn by seven horses, representing the seven days of the week.",
-            imageUrl = "https://files.catbox.moe/wcrlso",
+            imageUrl = "",
             material = "Red Sandstone",
-            dimensions = "18\" × 22\" × 5\"",
+            dimensions = "18" × 22" × 5"",
             price = "₹1,40,000",
             artist = "Sri Vishwanath Shilpi",
             style = "Kalinga",
             isAvailable = true,
-            aspectRatio = 1.17f
+            aspectRatio = 1.17f,
+            drawableRes = R.drawable.sks_nataraja
         ),
         Sculpture(
             id = "SKS-019",
             name = "Jain Tirthankara Seated",
             description = "A Jain Tirthankara in deep meditation (Kayotsarga), seated in Padmasana.",
-            imageUrl = "https://files.catbox.moe/3whmad",
+            imageUrl = "",
             material = "White Marble",
-            dimensions = "20\" × 14\" × 8\"",
+            dimensions = "20" × 14" × 8"",
             price = "₹90,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Chalukyan",
             isAvailable = true,
-            aspectRatio = 0.75f
+            aspectRatio = 0.75f,
+            drawableRes = R.drawable.sks_ganesha
         ),
         Sculpture(
             id = "SKS-020",
             name = "Nandi Bull Seated",
             description = "The sacred bull Nandi, vehicle of Lord Shiva, seated with folded legs and alert ears.",
-            imageUrl = "https://files.catbox.moe/5ii5bj",
+            imageUrl = "",
             material = "Black Granite",
-            dimensions = "14\" × 18\" × 12\"",
+            dimensions = "14" × 18" × 12"",
             price = "₹70,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Dravidian",
             isAvailable = true,
-            aspectRatio = 1.17f
+            aspectRatio = 1.17f,
+            drawableRes = R.drawable.sks_nandi
         ),
         Sculpture(
             id = "SKS-021",
             name = "Chamundi Devi Panel",
             description = "A relief panel depicting Goddess Chamundeshwari, the fierce form of Durga, patron deity of Mysuru.",
-            imageUrl = "https://files.catbox.moe/h6w838",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "22\" × 16\" × 4\"",
+            dimensions = "22" × 16" × 4"",
             price = "₹1,85,000",
             artist = "Sri Nagaraja Shilpi",
             style = "Hoysala",
             isAvailable = false,
-            aspectRatio = 0.75f
+            aspectRatio = 0.75f,
+            drawableRes = R.drawable.sks_durga
         ),
         Sculpture(
             id = "SKS-022",
             name = "Kamadahana Relief",
             description = "The dramatic scene of Shiva opening his third eye to incinerate Kamadeva. A masterwork of narrative sculpture.",
-            imageUrl = "https://files.catbox.moe/oa3rlz",
+            imageUrl = "",
             material = "Chlorite Soapstone",
-            dimensions = "18\" × 18\" × 5\"",
+            dimensions = "18" × 18" × 5"",
             price = "₹2,10,000",
             artist = "Sri Raghavendra Shilpi",
             style = "Hoysala",
             isAvailable = true,
-            aspectRatio = 1.0f
+            aspectRatio = 1.0f,
+            drawableRes = R.drawable.sks_shivalingam
         )
     )
 
@@ -375,7 +396,7 @@ object SculptureRepository {
                 "Narrative panels from the Ramayana and Mahabharata",
                 "Use of chlorite soapstone"
             ),
-            imageUrl = "https://files.catbox.moe/e50f9d"
+            imageUrl = ""
         ),
         HeritageStyle(
             name = "Dravidian",
@@ -390,7 +411,7 @@ object SculptureRepository {
                 "Dwarapala figures with fierce expressions",
                 "Strict Agamic proportional systems"
             ),
-            imageUrl = "https://files.catbox.moe/ozgpsd"
+            imageUrl = ""
         ),
         HeritageStyle(
             name = "Chalukyan",
@@ -405,7 +426,7 @@ object SculptureRepository {
                 "Ceiling panels with Brahma, Vishnu, and Shiva",
                 "Elegant, restrained ornamentation"
             ),
-            imageUrl = "https://files.catbox.moe/wcrlso"
+            imageUrl = ""
         )
     )
 

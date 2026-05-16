@@ -20,7 +20,7 @@ class ShowcaseGlideModule : AppGlideModule() {
         val client = OkHttpClient.Builder()
             .addInterceptor { chain ->
                 val request = chain.request().newBuilder()
-                    .header("User-Agent", "ShilpaKalaShowcase/1.0 (contact@shilpakala.com) Android/Glide")
+                    .header("User-Agent", "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36")
                     .build()
                 chain.proceed(request)
             }

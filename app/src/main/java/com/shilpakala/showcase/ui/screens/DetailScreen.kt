@@ -47,8 +47,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.bumptech.glide.integration.compose.ExperimentalGlideComposeApi
-import com.bumptech.glide.integration.compose.GlideImage
+import androidx.compose.foundation.Image
+import androidx.compose.ui.res.painterResource
 import com.shilpakala.showcase.data.repository.SculptureRepository
 import com.shilpakala.showcase.ui.components.EnquireButton
 import com.shilpakala.showcase.ui.theme.AvailableGreen
@@ -66,7 +66,7 @@ import com.shilpakala.showcase.util.WhatsAppHelper
  * @param onBack Navigate back
  * @param onViewTimeline Navigate to the creation timeline
  */
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalGlideComposeApi::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DetailScreen(
     sculptureId: String,
@@ -114,20 +114,10 @@ fun DetailScreen(
                 .verticalScroll(rememberScrollState())
                 .padding(innerPadding)
         ) {
-            // Fix for Wikimedia image loading
-            val glideUrl = remember(sculpture.imageUrl) {
-                com.bumptech.glide.load.model.GlideUrl(
-                    sculpture.imageUrl,
-                    com.bumptech.glide.load.model.LazyHeaders.Builder()
-                        .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
-                        .build()
-                )
-            }
-            
-            // ── Hero Image (tappable for zoom) ──
+            // ── Hero Image ──
             Box {
-                GlideImage(
-                    model = glideUrl,
+                Image(
+                    painter = painterResource(id = sculpture.drawableRes),
                     contentDescription = sculpture.name,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier

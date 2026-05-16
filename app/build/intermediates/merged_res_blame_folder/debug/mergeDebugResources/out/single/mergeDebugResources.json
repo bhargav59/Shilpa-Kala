@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.shilpakala.showcase.app-debug-57:/drawable-nodpi_saraswati.jpg.flat",
+        "source": "com.shilpakala.showcase.app-main-59:/drawable-nodpi/saraswati.jpg"
+    },
+    {
+        "merged": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-debug-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-57:/drawable-nodpi_nataraja.jpg.flat",
+        "source": "com.shilpakala.showcase.app-main-59:/drawable-nodpi/nataraja.jpg"
+    },
+    {
+        "merged": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-debug-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-57:/drawable-nodpi_ganesha.jpg.flat",
+        "source": "com.shilpakala.showcase.app-main-59:/drawable-nodpi/ganesha.jpg"
+    },
+    {
+        "merged": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-debug-57:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-main-59:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-57:/drawable-nodpi_madanika.jpg.flat",
+        "source": "com.shilpakala.showcase.app-main-59:/drawable-nodpi/madanika.jpg"
+    },
+    {
+        "merged": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-debug-57:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/bhaskar/.gradle/daemon/8.9/com.shilpakala.showcase.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-debug-57:/drawable-nodpi_lakshmi.jpg.flat",
+        "source": "com.shilpakala.showcase.app-main-59:/drawable-nodpi/lakshmi.jpg"
+    }
+]

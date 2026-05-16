@@ -2,6 +2,7 @@ package com.shilpakala.showcase.ui.components
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -11,7 +12,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -33,10 +33,9 @@ import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.bumptech.glide.integration.compose.ExperimentalGlideComposeApi
-import com.bumptech.glide.integration.compose.GlideImage
 import com.shilpakala.showcase.data.model.Sculpture
 import com.shilpakala.showcase.ui.theme.AvailableGreen
 import com.shilpakala.showcase.ui.theme.GalleryCardGray
@@ -47,12 +46,11 @@ import com.shilpakala.showcase.ui.theme.SoldRed
  * A gallery card for displaying a sculpture in the staggered grid.
  *
  * Features:
- * - Glide-loaded image with gradient overlay for text readability
- * - Subtle scale animation on press for tactile feedback
+ * - Locally bundled image loaded from res/drawable (always works, no internet needed)
+ * - Subtle scale animation on press for premium tactile feel
  * - Material badge showing the stone/wood material
  * - Availability indicator dot
  */
-@OptIn(ExperimentalGlideComposeApi::class)
 @Composable
 fun SculptureCard(
     sculpture: Sculpture,
@@ -82,19 +80,9 @@ fun SculptureCard(
         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
     ) {
         Box {
-            // Fix for Wikimedia image loading (requires User-Agent)
-            val glideUrl = remember(sculpture.imageUrl) {
-                com.bumptech.glide.load.model.GlideUrl(
-                    sculpture.imageUrl,
-                    com.bumptech.glide.load.model.LazyHeaders.Builder()
-                        .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
-                        .build()
-                )
-            }
-
-            // Sculpture image
-            GlideImage(
-                model = glideUrl,
+            // Load image from local drawable resource — guaranteed to work offline
+            Image(
+                painter = painterResource(id = sculpture.drawableRes),
                 contentDescription = sculpture.name,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier

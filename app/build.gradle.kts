@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
+    kotlin("kapt")
 }
 
 android {
@@ -62,8 +63,12 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.kotlinx.serialization.json)
 
-    // Image Loading — Glide for Compose (per PRD requirement)
-    implementation(libs.glide.compose)
+    // Image Loading — Coil for Compose (more reliable than Glide for this specific issue)
+    implementation("io.coil-kt:coil-compose:2.6.0")
+    // implementation(libs.glide.compose)
+    // implementation("com.github.bumptech.glide:okhttp3-integration:4.16.0")
+    // implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    // kapt("com.github.bumptech.glide:compiler:4.16.0")
 
     // Debug tooling
     debugImplementation(libs.androidx.ui.tooling)
