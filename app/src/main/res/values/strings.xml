@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shilpa-Kala Showcase</string>
+    <string name="app_tagline">Ancient Art. Modern Gallery.</string>
+    <string name="gallery_title">Gallery</string>
+    <string name="heritage_title">Heritage</string>
+    <string name="detail_title">Sculpture Detail</string>
+    <string name="timeline_title">Creation Journey</string>
+    <string name="enquire_button">Enquire on WhatsApp</string>
+    <string name="view_journey">View Creation Journey</string>
+    <string name="material_label">Material</string>
+    <string name="dimensions_label">Dimensions</string>
+    <string name="style_label">Style</string>
+    <string name="artist_label">Artist</string>
+    <string name="price_label">Price</string>
+    <string name="available">Available</string>
+    <string name="sold">Sold</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed on this device</string>
+    <string name="day_count">Day %d</string>
+    <string name="zoom_hint">Pinch to zoom • Double-tap to reset</string>
+</resources>
