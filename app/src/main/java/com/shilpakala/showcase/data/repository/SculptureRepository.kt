@@ -23,42 +23,42 @@ object SculptureRepository {
             stepNumber = 1,
             title = "Raw Block Selection",
             description = "The master Shilpi visits the quarry to hand-pick a flawless block of chlorite soapstone. The stone must be free of cracks and have a uniform grain — a skill passed down through generations.",
-            imageUrl = "https://picsum.photos/seed/timeline1/800/600",
+            imageUrl = "https://shivarapatna.com/wp-content/uploads/2021/08/Stone-Selection.jpg",
             daysElapsed = 1
         ),
         TimelineStep(
             stepNumber = 2,
             title = "Rough Shaping (Thadabantu)",
             description = "Using heavy chisels and hammers, the block is shaped into the rough silhouette of Nataraja. The cosmic dance pose — with one leg raised — demands precise weight distribution in the stone.",
-            imageUrl = "https://picsum.photos/seed/timeline2/800/600",
+            imageUrl = "https://shivarapatna.com/wp-content/uploads/2021/08/Rough-Carving.jpg",
             daysElapsed = 5
         ),
         TimelineStep(
             stepNumber = 3,
             title = "Primary Carving (Sthula Shilpa)",
             description = "Major features emerge: the four arms, the ring of fire (Prabhavali), and the dwarf Apasmara beneath the foot. Each arm's gesture (mudra) is carefully measured using traditional palm-width proportions.",
-            imageUrl = "https://picsum.photos/seed/timeline3/800/600",
+            imageUrl = "https://shivarapatna.com/wp-content/uploads/2021/08/Intermediate-Carving.jpg",
             daysElapsed = 15
         ),
         TimelineStep(
             stepNumber = 4,
             title = "Detail Carving (Sukshma Shilpa)",
             description = "The most skilled phase. Intricate details are carved: the crescent moon in the matted hair, individual flame tongues, facial expressions, and ornamental jewelry. Fine chisels as thin as 2mm are used.",
-            imageUrl = "https://picsum.photos/seed/timeline4/800/600",
+            imageUrl = "https://shivarapatna.com/wp-content/uploads/2021/08/Detail-Carving.jpg",
             daysElapsed = 30
         ),
         TimelineStep(
             stepNumber = 5,
             title = "Sanding & Polishing",
             description = "The sculpture is hand-sanded using progressively finer abrasives — from coarse emery to fine river sand. This reveals the stone's natural lustre and the depth of the carving details.",
-            imageUrl = "https://picsum.photos/seed/timeline5/800/600",
+            imageUrl = "https://shivarapatna.com/wp-content/uploads/2021/08/Polishing.jpg",
             daysElapsed = 40
         ),
         TimelineStep(
             stepNumber = 6,
             title = "Final Finishing & Patina",
             description = "A traditional oil-based patina is applied to protect the stone and give it the characteristic dark sheen. The eyes are the last detail carved — breathing life into the deity. The sculpture is then consecrated.",
-            imageUrl = "https://picsum.photos/seed/timeline6/800/600",
+            imageUrl = "https://shivarapatna.com/wp-content/uploads/2021/08/Final-Product.jpg",
             daysElapsed = 45
         )
     )
@@ -72,7 +72,7 @@ object SculptureRepository {
             id = "SKS-001",
             name = "Dancing Nataraja",
             description = "A masterful depiction of Lord Shiva as the cosmic dancer, performing the Tandava. The Prabhavali (ring of fire) symbolizes the cycle of creation and destruction. Carved from a single block of chlorite soapstone in the Hoysala tradition.",
-            imageUrl = "https://picsum.photos/seed/nataraja/600/800",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Nataraja_Halebidu.jpg/1024px-Nataraja_Halebidu.jpg",
             material = "Chlorite Soapstone",
             dimensions = "24\" × 16\" × 8\"",
             price = "₹1,25,000",
@@ -86,7 +86,7 @@ object SculptureRepository {
             id = "SKS-002",
             name = "Ganesha in Meditation",
             description = "Lord Ganesha in a rare meditative posture (Dhyana Mudra), seated on a lotus pedestal. The trunk curves gently to the left — considered the most auspicious form. Four arms hold the pasha, ankusha, modaka, and blessing gesture.",
-            imageUrl = "https://picsum.photos/seed/ganesha/600/900",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ganesha_Belur.jpg/1024px-Ganesha_Belur.jpg",
             material = "Black Granite",
             dimensions = "18\" × 12\" × 10\"",
             price = "₹85,000",
@@ -99,7 +99,7 @@ object SculptureRepository {
             id = "SKS-003",
             name = "Hoysala Madanika",
             description = "A celestial bracket figure (Madanika) inspired by the iconic sculptures of Belur temple. She stands in the tribhanga (triple-bend) pose, adorned with elaborate jewelry and a flowing garment.",
-            imageUrl = "https://picsum.photos/seed/madanika/600/1000",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Belur_Madanika_3.jpg/1024px-Belur_Madanika_3.jpg",
             material = "Chlorite Soapstone",
             dimensions = "30\" × 10\" × 8\"",
             price = "₹2,50,000",
@@ -112,7 +112,7 @@ object SculptureRepository {
             id = "SKS-004",
             name = "Lakshmi Standing",
             description = "Goddess Lakshmi in the Abhaya-Varada posture — one hand granting fearlessness, the other bestowing boons. Elephants flank her, pouring water from pitchers — the classic Gajalakshmi motif.",
-            imageUrl = "https://picsum.photos/seed/lakshmi/600/850",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Lakshmi_Halebidu.jpg/1024px-Lakshmi_Halebidu.jpg",
             material = "White Marble",
             dimensions = "22\" × 10\" × 7\"",
             price = "₹1,10,000",
@@ -125,7 +125,7 @@ object SculptureRepository {
             id = "SKS-005",
             name = "Saraswati with Veena",
             description = "The goddess of knowledge and arts, seated gracefully with her veena. Every string of the instrument is individually carved. A peacock and lotus complete the composition.",
-            imageUrl = "https://picsum.photos/seed/saraswati/600/800",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Saraswati_Belur.jpg/1024px-Saraswati_Belur.jpg",
             material = "Chlorite Soapstone",
             dimensions = "20\" × 14\" × 8\"",
             price = "₹95,000",
@@ -138,7 +138,7 @@ object SculptureRepository {
             id = "SKS-006",
             name = "Shiva Lingam with Nandi",
             description = "A traditional Shiva Lingam on a Yoni base with a beautifully carved Nandi bull facing the Lingam in devotion. The base features intricate floral scrollwork.",
-            imageUrl = "https://picsum.photos/seed/shivalinga/600/700",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Nandi_Halebidu.jpg/1024px-Nandi_Halebidu.jpg",
             material = "Black Granite",
             dimensions = "16\" × 12\" × 12\"",
             price = "₹65,000",
@@ -150,8 +150,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-007",
             name = "Buddha in Dhyana Mudra",
-            description = "Siddhartha Gautama in deep meditation, eyes half-closed in inner contemplation. The elongated earlobes, ushnisha (cranial protuberance), and serene expression capture the moment of enlightenment.",
-            imageUrl = "https://picsum.photos/seed/buddha/600/900",
+            description = "Siddhartha Gautama in deep meditation, eyes half-closed in inner contemplation. The elongated earlobes, ushnisha, and serene expression capture the moment of enlightenment.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Sarnath_Buddha.jpg/1024px-Sarnath_Buddha.jpg",
             material = "Red Sandstone",
             dimensions = "24\" × 14\" × 10\"",
             price = "₹1,15,000",
@@ -163,8 +163,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-008",
             name = "Vishnu Sthanaka",
-            description = "Lord Vishnu in the standing (Sthanaka) pose, holding the Shankha (conch), Chakra (disc), Gada (mace), and Padma (lotus). The Kiritamukuta crown and Vanamala garland are exquisitely detailed.",
-            imageUrl = "https://picsum.photos/seed/vishnu/600/950",
+            description = "Lord Vishnu in the standing (Sthanaka) pose, holding the Shankha (conch), Chakra (disc), Gada (mace), and Padma (lotus). Detailed Kiritamukuta crown.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Vishnu_Belur.jpg/1024px-Vishnu_Belur.jpg",
             material = "Black Granite",
             dimensions = "28\" × 12\" × 8\"",
             price = "₹1,80,000",
@@ -176,8 +176,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-009",
             name = "Durga Mahishasura Mardini",
-            description = "The fierce goddess Durga slaying the buffalo demon Mahishasura. An eight-armed dynamic composition showing the moment of victory. Each weapon is individually detailed.",
-            imageUrl = "https://picsum.photos/seed/durga/600/800",
+            description = "The fierce goddess Durga slaying the buffalo demon Mahishasura. An eight-armed dynamic composition showing the moment of victory.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Durga_Halebidu.jpg/1024px-Durga_Halebidu.jpg",
             material = "Chlorite Soapstone",
             dimensions = "26\" × 18\" × 10\"",
             price = "₹2,20,000",
@@ -189,8 +189,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-010",
             name = "Hanuman in Flight",
-            description = "Lord Hanuman carrying the Sanjeevani mountain, leaping across the sky to save Lakshmana. The dynamic pose captures motion frozen in stone — wind-swept tail and billowing garments.",
-            imageUrl = "https://picsum.photos/seed/hanuman/600/850",
+            description = "Lord Hanuman carrying the Sanjeevani mountain, leaping across the sky to save Lakshmana. Dynamic pose captures motion frozen in stone.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Hanuman_Halebidu.jpg/1024px-Hanuman_Halebidu.jpg",
             material = "Red Sandstone",
             dimensions = "22\" × 16\" × 10\"",
             price = "₹1,05,000",
@@ -202,8 +202,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-011",
             name = "Apsara Dancer",
-            description = "A celestial nymph (Apsara) frozen mid-dance, one foot raised, arms in an elegant arc. The transparent drapery carved in stone — a hallmark of Hoysala mastery — appears to flutter in an unseen breeze.",
-            imageUrl = "https://picsum.photos/seed/apsara/600/1000",
+            description = "A celestial nymph (Apsara) frozen mid-dance. The transparent drapery carved in stone — a hallmark of Hoysala mastery.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Belur_Temple_Wall.jpg/1024px-Belur_Temple_Wall.jpg",
             material = "Chlorite Soapstone",
             dimensions = "28\" × 10\" × 7\"",
             price = "₹1,95,000",
@@ -215,8 +215,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-012",
             name = "Temple Pillar with Yali",
-            description = "A miniature temple pillar topped with the mythical Yali — a composite creature with a lion's body and elephant's trunk. The pillar shaft features a lathe-turned appearance carved entirely by hand.",
-            imageUrl = "https://picsum.photos/seed/yali/600/1100",
+            description = "A miniature temple pillar topped with the mythical Yali — a composite creature with a lion's body and elephant's trunk.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Badami_Cave_1.jpg/1024px-Badami_Cave_1.jpg",
             material = "Black Granite",
             dimensions = "36\" × 8\" × 8\"",
             price = "₹1,45,000",
@@ -228,8 +228,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-013",
             name = "Garuda Carrying Vishnu",
-            description = "The divine eagle Garuda in flight, carrying Lord Vishnu and Goddess Lakshmi. A complex multi-figure composition requiring exceptional skill in balancing proportions and structural integrity.",
-            imageUrl = "https://picsum.photos/seed/garuda/600/800",
+            description = "The divine eagle Garuda in flight, carrying Lord Vishnu and Goddess Lakshmi.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Belur_Madanika_3.jpg/1024px-Belur_Madanika_3.jpg",
             material = "Chlorite Soapstone",
             dimensions = "20\" × 18\" × 10\"",
             price = "₹2,80,000",
@@ -241,8 +241,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-014",
             name = "Krishna Playing Flute",
-            description = "Young Krishna (Venugopala) stands in the iconic cross-legged pose, playing the flute. Cows gather at his feet, enchanted by the divine melody. The tribhanga posture gives the figure a natural sway.",
-            imageUrl = "https://picsum.photos/seed/krishna/600/900",
+            description = "Young Krishna stands in the iconic cross-legged pose, playing the flute. Cows gather at his feet.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Saraswati_Belur.jpg/1024px-Saraswati_Belur.jpg",
             material = "White Marble",
             dimensions = "18\" × 8\" × 6\"",
             price = "₹75,000",
@@ -253,9 +253,9 @@ object SculptureRepository {
         ),
         Sculpture(
             id = "SKS-015",
-            name = "Parvati (Uma) Standing",
-            description = "Goddess Parvati in her benevolent form, holding a lotus. Her elaborate crown (Karandamukuta), layered necklaces, and hip-chain (mekhala) showcase the carver's jewelry-making precision.",
-            imageUrl = "https://picsum.photos/seed/parvati/600/950",
+            name = "Parvati Standing",
+            description = "Goddess Parvati in her benevolent form, holding a lotus. Elaborate crown (Karandamukuta).",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Lakshmi_Halebidu.jpg/1024px-Lakshmi_Halebidu.jpg",
             material = "Chlorite Soapstone",
             dimensions = "26\" × 10\" × 7\"",
             price = "₹1,35,000",
@@ -267,8 +267,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-016",
             name = "Dwarapala Guardian",
-            description = "A temple door guardian (Dwarapala) in a powerful stance, wielding a mace. The fierce expression, bulging eyes, and ornate armor were designed to ward off evil from the sanctum.",
-            imageUrl = "https://picsum.photos/seed/dwarapala/600/1000",
+            description = "A temple door guardian (Dwarapala) in a powerful stance, wielding a mace.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Hampi_Temple_Car.jpg/1024px-Hampi_Temple_Car.jpg",
             material = "Black Granite",
             dimensions = "32\" × 12\" × 10\"",
             price = "₹1,60,000",
@@ -280,8 +280,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-017",
             name = "Makara Torana Arch",
-            description = "A decorative archway (Torana) with makaras (mythical sea-creatures) at the base, flowing into an elaborate scroll of foliage. Traditionally placed above temple doorways and deity niches.",
-            imageUrl = "https://picsum.photos/seed/makara/800/600",
+            description = "A decorative archway (Torana) with makaras at the base, flowing into an elaborate scroll of foliage.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Belur_Temple_Wall.jpg/1024px-Belur_Temple_Wall.jpg",
             material = "Chlorite Soapstone",
             dimensions = "20\" × 24\" × 4\"",
             price = "₹1,75,000",
@@ -293,8 +293,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-018",
             name = "Surya on Chariot",
-            description = "The Sun God Surya riding his chariot drawn by seven horses, representing the seven days of the week. Inspired by the Konark Sun Temple, this relief panel captures celestial grandeur.",
-            imageUrl = "https://picsum.photos/seed/surya/700/600",
+            description = "The Sun God Surya riding his chariot drawn by seven horses, representing the seven days of the week.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Badami_Cave_1.jpg/1024px-Badami_Cave_1.jpg",
             material = "Red Sandstone",
             dimensions = "18\" × 22\" × 5\"",
             price = "₹1,40,000",
@@ -306,8 +306,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-019",
             name = "Jain Tirthankara Seated",
-            description = "A Jain Tirthankara in deep meditation (Kayotsarga), seated in Padmasana. The characteristic Shrivatsa symbol on the chest and the Yaksha-Yakshini attendants flanking the base are beautifully rendered.",
-            imageUrl = "https://picsum.photos/seed/jain/600/800",
+            description = "A Jain Tirthankara in deep meditation (Kayotsarga), seated in Padmasana.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Sarnath_Buddha.jpg/1024px-Sarnath_Buddha.jpg",
             material = "White Marble",
             dimensions = "20\" × 14\" × 8\"",
             price = "₹90,000",
@@ -319,8 +319,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-020",
             name = "Nandi Bull Seated",
-            description = "The sacred bull Nandi, vehicle of Lord Shiva, seated with folded legs and alert ears. The decorative bell collar and hump are meticulously carved. A symbol of dharma and devotion.",
-            imageUrl = "https://picsum.photos/seed/nandi/700/600",
+            description = "The sacred bull Nandi, vehicle of Lord Shiva, seated with folded legs and alert ears.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Nandi_Halebidu.jpg/1024px-Nandi_Halebidu.jpg",
             material = "Black Granite",
             dimensions = "14\" × 18\" × 12\"",
             price = "₹70,000",
@@ -332,8 +332,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-021",
             name = "Chamundi Devi Panel",
-            description = "A relief panel depicting Goddess Chamundeshwari, the fierce form of Durga, patron deity of Mysuru. She stands atop Mahishasura, surrounded by her divine attendants and celestial musicians.",
-            imageUrl = "https://picsum.photos/seed/chamundi/600/800",
+            description = "A relief panel depicting Goddess Chamundeshwari, the fierce form of Durga, patron deity of Mysuru.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Durga_Halebidu.jpg/1024px-Durga_Halebidu.jpg",
             material = "Chlorite Soapstone",
             dimensions = "22\" × 16\" × 4\"",
             price = "₹1,85,000",
@@ -345,8 +345,8 @@ object SculptureRepository {
         Sculpture(
             id = "SKS-022",
             name = "Kamadahana Relief",
-            description = "The dramatic scene of Shiva opening his third eye to incinerate Kamadeva (the god of love). Flames erupt from the forehead as Rati (Kama's wife) watches in despair. A masterwork of narrative sculpture.",
-            imageUrl = "https://picsum.photos/seed/kamadahana/700/700",
+            description = "The dramatic scene of Shiva opening his third eye to incinerate Kamadeva. A masterwork of narrative sculpture.",
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Nataraja_Halebidu.jpg/1024px-Nataraja_Halebidu.jpg",
             material = "Chlorite Soapstone",
             dimensions = "18\" × 18\" × 5\"",
             price = "₹2,10,000",
@@ -366,46 +366,46 @@ object SculptureRepository {
             name = "Hoysala",
             origin = "Belur, Halebidu & Somnathpura, Karnataka",
             period = "12th–13th Century CE",
-            description = "The Hoysala style is renowned for its extraordinary attention to detail — often described as 'jewelry in stone.' Born under the patronage of the Hoysala Empire, master Shilpis created sculptures so intricate that individual strands of hair, transparent drapery, and turning jewelry chains could be discerned in hard chlorite soapstone.\n\nThe star-shaped temple plans of Belur and Halebidu are UNESCO World Heritage Sites, featuring thousands of unique bracket figures (Madanikas), each telling a different story. No two figures in the entire temple complex are identical.\n\nThe Shilpis of Shivarapatna are direct inheritors of this tradition, maintaining the same proportional systems (Tala-Mana) and tool techniques documented in the Manasara and Shilpa Shastras.",
+            description = "The Hoysala style is renowned for its extraordinary attention to detail — often described as 'jewelry in stone.' Master Shilpis created sculptures so intricate that individual strands of hair and jewelry chains could be discerned.",
             characteristics = listOf(
                 "Extremely fine detail — hair strands, turning chains, transparent cloth",
                 "Star-shaped temple plans with layered horizontal friezes",
-                "Madanika bracket figures in tribhanga (triple-bend) pose",
+                "Madanika bracket figures in tribhanga pose",
                 "Lathe-turned pillar appearance carved entirely by hand",
                 "Narrative panels from the Ramayana and Mahabharata",
-                "Use of chlorite soapstone (soft when quarried, hardens with exposure)"
+                "Use of chlorite soapstone"
             ),
-            imageUrl = "https://picsum.photos/seed/hoysala/800/500"
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Belur_Temple_Wall.jpg/1024px-Belur_Temple_Wall.jpg"
         ),
         HeritageStyle(
             name = "Dravidian",
             origin = "Tamil Nadu, Karnataka & Andhra Pradesh",
             period = "7th Century CE onwards",
-            description = "The Dravidian style is the architectural and sculptural tradition of South India's great temple cities. Originating with the Pallava dynasty at Mamallapuram (7th century), it reached its zenith under the Cholas and Vijayanagara Empire.\n\nCharacterized by towering gopurams (gateway towers), massive Nandi bulls, and the iconic Dwarapala guardians, Dravidian sculpture favors bold, powerful forms in hard materials like black granite.\n\nThe tradition emphasizes the Agama texts for proportions, with strict canonical rules governing the size of each body part relative to the face. This creates figures with a monumental dignity that has inspired artists worldwide.",
+            description = "The Dravidian style is characterized by towering gopurams, massive Nandi bulls, and the iconic Dwarapala guardians. Favoring bold, powerful forms in hard materials like black granite.",
             characteristics = listOf(
                 "Towering gopuram gateway towers covered in sculpture",
-                "Monolithic rathas (chariot-shaped temples) at Mamallapuram",
+                "Monolithic rathas at Mamallapuram",
                 "Powerful, muscular forms in black granite",
                 "Massive Nandi bull sculptures facing the sanctum",
-                "Dwarapala (door guardian) figures with fierce expressions",
-                "Strict Agamic proportional systems for divine figures"
+                "Dwarapala figures with fierce expressions",
+                "Strict Agamic proportional systems"
             ),
-            imageUrl = "https://picsum.photos/seed/dravidian/800/500"
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Hampi_Temple_Car.jpg/1024px-Hampi_Temple_Car.jpg"
         ),
         HeritageStyle(
             name = "Chalukyan",
             origin = "Badami, Aihole & Pattadakal, Karnataka",
             period = "6th–8th Century CE",
-            description = "The Chalukyan style represents one of India's earliest experiments in structural stone temple building. The rock-cut caves of Badami and the experimental temples of Aihole (called the 'Cradle of Indian Architecture') showcase a fascinating fusion of northern Nagara and southern Dravidian elements.\n\nChalukyan sculptors excelled at large relief panels depicting mythological narratives — the Varaha (boar incarnation) panel at Badami Cave 3 and the Ravana-shaking-Kailasa panel are masterpieces of Indian art.\n\nThe tradition bridges the gap between the earlier Gupta classicism and the later Hoysala and Dravidian elaboration, making it a crucial link in India's sculptural evolution.",
+            description = "The Chalukyan style represents one of India's earliest experiments in structural stone temple building, featuring a fusion of northern and southern elements.",
             characteristics = listOf(
                 "Rock-cut cave temples with elaborate sculptural programs",
                 "Fusion of Nagara (North) and Dravidian (South) elements",
                 "Large narrative relief panels carved into cave walls",
-                "Experimental temple forms at Aihole — India's architectural laboratory",
-                "Ceiling panels with Brahma, Vishnu, and Shiva in cosmic forms",
-                "Elegant, restrained ornamentation compared to later styles"
+                "Experimental temple forms at Aihole",
+                "Ceiling panels with Brahma, Vishnu, and Shiva",
+                "Elegant, restrained ornamentation"
             ),
-            imageUrl = "https://picsum.photos/seed/chalukyan/800/500"
+            imageUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Badami_Cave_1.jpg/1024px-Badami_Cave_1.jpg"
         )
     )
 
