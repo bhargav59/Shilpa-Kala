@@ -114,10 +114,20 @@ fun DetailScreen(
                 .verticalScroll(rememberScrollState())
                 .padding(innerPadding)
         ) {
+            // Fix for Wikimedia image loading
+            val glideUrl = remember(sculpture.imageUrl) {
+                com.bumptech.glide.load.model.GlideUrl(
+                    sculpture.imageUrl,
+                    com.bumptech.glide.load.model.LazyHeaders.Builder()
+                        .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
+                        .build()
+                )
+            }
+            
             // ── Hero Image (tappable for zoom) ──
             Box {
                 GlideImage(
-                    model = sculpture.imageUrl,
+                    model = glideUrl,
                     contentDescription = sculpture.name,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier

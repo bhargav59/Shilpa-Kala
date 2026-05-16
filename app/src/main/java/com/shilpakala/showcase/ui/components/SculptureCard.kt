@@ -82,9 +82,19 @@ fun SculptureCard(
         elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
     ) {
         Box {
+            // Fix for Wikimedia image loading (requires User-Agent)
+            val glideUrl = remember(sculpture.imageUrl) {
+                com.bumptech.glide.load.model.GlideUrl(
+                    sculpture.imageUrl,
+                    com.bumptech.glide.load.model.LazyHeaders.Builder()
+                        .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
+                        .build()
+                )
+            }
+
             // Sculpture image
             GlideImage(
-                model = sculpture.imageUrl,
+                model = glideUrl,
                 contentDescription = sculpture.name,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier

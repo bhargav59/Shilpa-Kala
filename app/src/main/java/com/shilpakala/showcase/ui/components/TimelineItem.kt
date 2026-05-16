@@ -113,9 +113,19 @@ fun TimelineItem(
 
             Spacer(modifier = Modifier.height(12.dp))
 
+            // Fix for Wikimedia image loading
+            val glideUrl = androidx.compose.runtime.remember(step.imageUrl) {
+                com.bumptech.glide.load.model.GlideUrl(
+                    step.imageUrl,
+                    com.bumptech.glide.load.model.LazyHeaders.Builder()
+                        .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
+                        .build()
+                )
+            }
+
             // Step image
             GlideImage(
-                model = step.imageUrl,
+                model = glideUrl,
                 contentDescription = step.title,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier

@@ -114,8 +114,17 @@ private fun HeritageStyleCard(style: HeritageStyle) {
         Column {
             // Hero image with overlay
             Box {
+                // Fix for Wikimedia image loading
+                val glideUrl = androidx.compose.runtime.remember(style.imageUrl) {
+                    com.bumptech.glide.load.model.GlideUrl(
+                        style.imageUrl,
+                        com.bumptech.glide.load.model.LazyHeaders.Builder()
+                            .addHeader("User-Agent", "ShilpaKalaApp/1.0 (Android)")
+                            .build()
+                    )
+                }
                 GlideImage(
-                    model = style.imageUrl,
+                    model = glideUrl,
                     contentDescription = style.name,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxWidth().aspectRatio(16f / 9f).clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp))
